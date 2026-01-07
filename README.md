@@ -10,33 +10,18 @@ This tiny API returns random, generic, creative, and sometimes hilarious rejecti
 
 Built for humans, excuses, and humor.
 
-<!-- GitAds Sponsorship Badge -->
-<p align="center">
-  <a href="https://docs.gitads.dev/">
-    <img src="https://gitads.dev/assets/images/sponsor/camos/camo-3.png" alt="Sponsored by GitAds" />
-  </a>
-</p>
-
-<p align="center">
-  This project is <strong>sponsored by <a href="https://docs.gitads.dev/docs/getting-started/publishers">GitAds</a></strong>.<br>
-  You can get your GitHub repository sponsored too — <a href="https://docs.gitads.dev/docs/getting-started/publishers">create your account now</a>.
-</p>
-
----
-
 ## 🚀 API Usage
 
 **Base URL**
 ```
-https://naas.isalman.dev/no
+Wherever you publish it
 ```
 
 **Method:** `GET`  
-**Rate Limit:** `120 requests per minute per IP`
 
 ### 🔄 Example Request
 ```http
-GET /no
+GET /
 ```
 
 ### ✅ Example Response
@@ -52,33 +37,11 @@ Use it in apps, bots, landing pages, Slack integrations, rejection letters, or w
 
 ## 🛠️ Self-Hosting
 
-Want to run it yourself? It’s lightweight and simple.
+Want to run it yourself? It’s lightweight and simple (hahaha just kidding, its IIS).
 
-### 1. Clone this repository
-```bash
-git clone https://github.com/hotheadhacker/no-as-a-service.git
-cd no-as-a-service
-```
+### 1. Create a new VS project using Git Clone
 
-### 2. Install dependencies
-```bash
-npm install
-```
-
-### 3. Start the server
-```bash
-npm start
-```
-
-The API will be live at:
-```
-http://localhost:3000/no
-```
-
-You can also change the port using an environment variable:
-```bash
-PORT=5000 npm start
-```
+### 2. Publish to an IIS WebApplication folder
 
 ---
 
@@ -86,72 +49,21 @@ PORT=5000 npm start
 
 ```
 no-as-service/
-├── index.js            # Express API
-├── reasons.json        # 1000+ universal rejection reasons
-├── package.json
-├── .devcontainer.json  # VS Code / Github devcontainer setup
+├── NaaS.sln            # VS Solution File
+├── NaaS
+    ├── reasons.json    # 1000+ universal rejection reasons
+    ├── NaaS.csproj     # VS Project Fle
+    ├── Program.cs      # API class
 └── README.md
 ```
 
 ---
 
-## 📦 package.json
-
-For reference, here’s the package config:
-
-```json
-{
-  "name": "no-as-service",
-  "version": "1.0.0",
-  "description": "A lightweight API that returns random rejection or no reasons.",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js"
-  },
-  "author": "hotheadhacker",
-  "license": "MIT",
-  "dependencies": {
-    "express": "^4.18.2",
-    "express-rate-limit": "^7.0.0"
-  }
-}
-```
-
----
-
-## ⚓ Devcontainer
-
-If you open this repo in Github Codespaces, it will automatically use `.devcontainer.json` to set up your environment.  If you open it in VSCode, it will ask you if you want to reopen it in a container.
-
----
-## Projects Using No-as-a-Service
-
-Here are some projects and websites that creatively integrate [no-as-a-service](https://naas.isalman.dev/no) to deliver humorous or programmatic "no" responses:
-
-1. **[no-as-a-service-rust](https://github.com/ZAZPRO/no-as-a-service-rust)**  
-   Rust implementation of this project.
-
-2. **[CSG Admins](https://csg-admins.de)**  
-   A system administration and gaming service hub using no-as-a-service to provide playful negative responses across some admin panels and commands.
-
-3. **[FunnyAnswers - /no endpoint](https://www.funnyanswers.lol/no)**  
-   A humor-focused API playground that includes a mirror or wrapper for no-as-a-service, perfect for developers exploring fun HTTP-based responses.
-
-4. **[Gerador de Frases Aleatórias (pt-BR)](https://github.com/timeuz/frases-aleatorias)**
-   Uma reinterpretação em Python com frases em português, frontend e novas categorias.
-
-5. **[NoAsAnApp](https://github.com/omar-jarid/NoAsAnApp)**  
-   A simple native Android app calling no-as-a-service to provide negative responses.
-
-6. **[Your Project Here?](https://github.com/YOUR_REPO)**  
-   If you're using no-as-a-service in your project, open a pull request to be featured here!
-
----
-
-> Want to use no-as-a-service in your own project? Check out the usage section in this README and start returning **"no"** like a pro.
----
-
 ## 👤 Author
+
+Refactored with malicious joy by [sapph42](https://github.com/sapph42)
+
+## 👤 Original Author
 
 Created with creative stubbornness by [hotheadhacker](https://github.com/hotheadhacker)
 
