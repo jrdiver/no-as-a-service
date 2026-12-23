@@ -61,11 +61,12 @@ no-as-service/
 
 ## 👤 Author
 
-Refactored with malicious joy by [sapph42](https://github.com/sapph42)
+Dockerized the C# Edition to compact the resource usage of previous versions by [Jrdiver](https://github.com/jrdiver)
 
 ## 👤 Original Author
 
 Created with creative stubbornness by [hotheadhacker](https://github.com/hotheadhacker)
+Refactored with malicious joy to C# by [sapph42](https://github.com/sapph42)
 
 ---
 
