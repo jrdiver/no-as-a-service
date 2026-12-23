@@ -1,0 +1,13 @@
+**/.git
+**/.gitignore
+**/.vs
+**/.vscode
+**/.env
+**/bin
+**/obj
+**/*.*proj.user
+**/Dockerfile*
+**/.dockerignore
+**/docker-compose*
+README.md
+assets/
