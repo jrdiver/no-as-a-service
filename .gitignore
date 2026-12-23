@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/NaaS/DesignTimeBuild
+/.vs/NaaS/FileContentIndex
+/.vs/NaaS/v18
+/NaaS/bin/Debug
+/NaaS/obj
+/NaaS/Properties
